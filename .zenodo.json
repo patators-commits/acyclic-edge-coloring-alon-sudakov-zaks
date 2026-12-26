@@ -1,0 +1,31 @@
+{
+  "title": "Quadratic and Subcubic Upper Bounds for Acyclic Edge Coloring of Finite Simple Graphs and a Lower Bound for Regular Graphs",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of Quadratic and Subcubic Upper Bounds for Acyclic Edge Coloring of Finite Simple Graphs and a Lower Bound for Regular Graphs (proved theorems: Matboy.matboy, Matboy.regular_lower). The definitions faithfully encode acyclic edge coloring, and the universal upper bounds and regular-graph lower bound require genuine combinatorial proofs without assuming their conclusions. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/acyclic-edge-coloring-alon-sudakov-zaks",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
